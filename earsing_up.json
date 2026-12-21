@@ -1,15 +1,16 @@
 {
-  "latestversion": "0.0.01",
+  "latestVersion": "0.0.02",
   "forceUpdate": false,
+  "downloadUrl": "최신 APK 주소",
   "releases": [
     {
-      "version": "0.0.01",
-      "releaseDate": "2026-11-13",
+      "version": "0.0.02",
+      "releaseDate": "2026-12-21",
       "title": "모바일 앱 업데이트 안내",
       "notes": [
-        "화면 180도 회전 기능추가.(기기를 돌리면 자동으로 회전.)"
-      ],
-      "downloadUrl": "https://example.com"
+        "변경 내용 1",
+        "변경 내용 2"
+      ]
     }
   ]
 }
