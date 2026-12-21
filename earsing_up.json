@@ -3,7 +3,7 @@
   "forceUpdate": false,
   "releases": [
     {
-      "appversion": "0.0.01",
+      "version": "0.0.01",
       "releaseDate": "2026-11-13",
       "title": "모바일 앱 업데이트 안내",
       "notes": [
