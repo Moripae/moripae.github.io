@@ -31,7 +31,7 @@
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "capli-v1.1.2",
 "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
-"registeredAt": "2026-12-05",
+"registeredAt": "2026-11-08",
 "updatedAt": "2026-12-18"
 },
 {
@@ -47,7 +47,7 @@
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "livewootja-v1.0.1",
 "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
-"registeredAt": "2026-12-10",
+"registeredAt": "2026-11-21",
 "updatedAt": "2026-12-14"
 },
 {
@@ -63,7 +63,7 @@
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "walinkdeck-v1.4.0",
 "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-"registeredAt": "2026-12-01",
+"registeredAt": "2026-12-05",
 "updatedAt": "2026-12-23"
 },
 {
@@ -79,7 +79,7 @@
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "quickmemo-v1.0.0",
 "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
-"registeredAt": "2026-12-20",
+"registeredAt": "2026-12-17",
 "updatedAt": "2026-12-20"
 }
 ]
