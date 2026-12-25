@@ -8,7 +8,7 @@
 "name": "모리패(Moripae)",
 "logo": "https://moripae.github.io/icon/moripae_icon.png",
 "version": "0.0.2",
-"versionCode": 6,
+"versionCode": 2,
 "description": "PC 리듬 게임을 스마트폰으로 조작하는 모바일 컨트롤러 앱. 버튼·진동 설정 및 테마 지원.\n모리패(Moripae)는 PC용 리듬 게임을 스마트폰 터치 패드로 조작할 수 있도록 구성된 모바일 리듬게임 컨트롤러 앱입니다.",
 "downloadUrl": "https://drive.google.com/file/d/1H8iu7IWXRsc1dDd5wiTzL6WVxGvT81y5/view?usp=sharing",
 "manualUrl": "https://your-workspace.notion.site/moripae-manual",
@@ -16,7 +16,7 @@
 "releaseTag": "moripae-v2.0.0",
 "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
 "registeredAt": "2026-08-28",
-"updatedAt": "2026-12-22"
+"updatedAt": "2026-12-25"
 },
 {
 "id": "app_capli",
@@ -24,9 +24,9 @@
 "name": "카플리(CAPLI)",
 "logo": "https://moripae.github.io/icon/capli_icon.png",
 "version": "0.0.2",
-"versionCode": 3,
+"versionCode": 2,
 "description": "A/B면 14곡을 구성해 감상하고 공유·백업하는 레트로 카세트 플레이어 앱.\n카플리는 레트로 카세트테이프 감성과 플레이리스트를 결합해 A면·B면 각각 최대 7곡(합계 14곡)을 구성하고 감상할 수 있는 모바일·웹 기반 음악 플레이어 앱입니다.",
-"downloadUrl": "https://drive.google.com/file/d/16eeiUFKpB6eYNWs-EUfOp42H8heWwhG2/view?usp=sharing",
+"downloadUrl": "https://drive.google.com/file/d/1VJ2V_ZZjVXxt5ik4QRJr00oTjI0bXs1b/view?usp=sharing",
 "manualUrl": "https://your-workspace.notion.site/capli-manual",
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "capli-v1.1.2",
