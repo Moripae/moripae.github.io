@@ -2,14 +2,15 @@
   "latestVersion": "0.0.2",
   "versionCode": 2,
   "forceUpdate": false,
-  "downloadUrl": "https://drive.google.com/file/d/17ef6agnzKynFs1BIoGs_NYr3RYNOA5c4/view?usp=sharing",
+  "downloadUrl": "https://drive.google.com/file/d/1HvyiQlW3Xe4VyI9KBEfx8VQDpi7ovMey/view?usp=sharing",
   "releases": [
     {
       "Version": "0.0.2",
-      "releaseDate": "2026-12-21",
+      "releaseDate": "2026-12-25",
       "title": "업데이트 테스터 버전",
       "notes": [
-        "업데이트 테스트 버전"
+        "앱 이름 한글화",
+        "업데이트 버전 자동 다운로드 기능 추가"
       ]
     }
   ]
