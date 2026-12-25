@@ -32,7 +32,7 @@
 "releaseTag": "capli-v1.1.2",
 "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
 "registeredAt": "2026-11-08",
-"updatedAt": "2026-12-18"
+"updatedAt": "2026-12-25"
 },
 {
 "id": "app_bangsongsil",
@@ -43,12 +43,12 @@
 "versionCode": 2,
 "description": "효과음 패드, 자동 음량 조절, 페이드·1덱 DJ믹스를 한 화면에 담은 방송 콘솔 앱.\n방송실(BangSongSil)은 행사, 라디오·라이브 방송, 매장 및 현장 운영을 위해 설계된 모바일 방송 제어 앱입니다.\n가로 화면에 최적화된 콘솔 구조로 효과음 재생, 배경음악 재생, 1덱 DJ믹스 기능을 한곳에서 빠르게 조작할 수 있습니다.",
 "downloadUrl": "https://drive.google.com/file/d/1YxwTUVVzqEW7_Jh9pMJVQAi9MdML72Vn/view?usp=sharing",
-"manualUrl": "https://drive.google.com/file/d/1VJ2V_ZZjVXxt5ik4QRJr00oTjI0bXs1b/view?usp=sharing",
+"manualUrl": "https://your-workspace.notion.site/walinkdeck-manual",
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "livewootja-v1.0.1",
 "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
 "registeredAt": "2026-11-21",
-"updatedAt": "2026-12-14"
+"updatedAt": "2026-12-25"
 },
 {
 "id": "app_walinkdeck",
@@ -56,15 +56,15 @@
 "name": "원링크텍(WinLinkDeck)",
 "logo": "https://moripae.github.io/icon/winlinkdeck_icon.png",
 "version": "0.0.2",
-"versionCode": 5,
+"versionCode": 2,
 "description": "스마트폰·태블릿 버튼으로 PC를 제어하고 실시간 하드웨어 상태까지 확인하는 덱 컨트롤러.\nWinLinkDeck은 스마트폰이나 태블릿을 PC용 tactile(촉각 감각) 버튼 덱이자 실시간 시스템 모니터로 활용할 수 있는 컨트롤러 앱입니다.\n같은 Wi-Fi 환경에서 PC 프로그램과 연결해 자주 쓰는 프로그램·단축키·문장 복사등등을 버튼으로 실행하고, PC의 주요 상태까지 한눈에 확인할 수 있습니다.",
-"downloadUrl": "https://drive.google.com/file/d/17ef6agnzKynFs1BIoGs_NYr3RYNOA5c4/view?usp=sharing",
+"downloadUrl": "https://drive.google.com/file/d/1HvyiQlW3Xe4VyI9KBEfx8VQDpi7ovMey/view?usp=sharing",
 "manualUrl": "https://your-workspace.notion.site/walinkdeck-manual",
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "walinkdeck-v1.4.0",
 "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
 "registeredAt": "2026-12-05",
-"updatedAt": "2026-12-23"
+"updatedAt": "2026-12-25"
 },
 {
 "id": "app_earsing",
@@ -72,15 +72,15 @@
 "name": "이어싱(EarSing)",
 "logo": "https://moripae.github.io/icon/earsing_icon.png",
 "version": "0.0.2",
-"versionCode": 1,
+"versionCode": 2,
 "description": "이어폰으로 내 목소리를 실시간으로 들으며 연습하는 나만의 보컬 연습 앱! 구간 반복, 마이크 모니터링, 연습 기록 및 배지 시스템까지 한 번에 가능.\n이어싱(EarSing)은 유선 이어폰을 연결하고 유튜브의 원곡/반주 영상을 가져와서 내 목소리와 함께 실시간으로 들으며(인이어 모니터링) 연습할 수 있는 개인 맞춤형 보컬 연습 앱으로 매일의 연습 기록과 성취 배지를 모을 수 있습니다.",
-"downloadUrl": "https://drive.google.com/file/d/1O2_XP8FyFwy_NGVgwow1mnBoedlveqJa/view?usp=sharing",
+"downloadUrl": "https://drive.google.com/file/d/1jDNeXE0uPHAB0SUBWxQJbyGRaYYUcVCv/view?usp=sharing",
 "manualUrl": "https://your-workspace.notion.site/quickmemo-manual",
 "releaseRepo": "your-id/bima-releases",
 "releaseTag": "quickmemo-v1.0.0",
 "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
 "registeredAt": "2026-12-17",
-"updatedAt": "2026-12-20"
+"updatedAt": "2026-12-25"
 }
 ]
 }
