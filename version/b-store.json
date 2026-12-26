@@ -20,7 +20,7 @@
 },
 {
 "id": "app_capli",
-"packageId": "com.capli",
+"packageId": "com.bmf.capli",
 "name": "카플리(CAPLI)",
 "logo": "https://moripae.github.io/icon/capli_icon.png",
 "version": "0.0.2",
@@ -36,7 +36,7 @@
 },
 {
 "id": "app_bangsongsil",
-"packageId": "com.bangsongsil",
+"packageId": "com.bmf.bangsongsil",
 "name": "방송실(BangSongSil)",
 "logo": "https://moripae.github.io/icon/bangsongsil_icon.png",
 "version": "0.0.2",
@@ -52,7 +52,7 @@
 },
 {
 "id": "app_walinkdeck",
-"packageId": "com.winlinkdeck",
+"packageId": "com.bmf.winlinkdeck",
 "name": "원링크텍(WinLinkDeck)",
 "logo": "https://moripae.github.io/icon/winlinkdeck_icon.png",
 "version": "0.0.2",
@@ -68,7 +68,7 @@
 },
 {
 "id": "app_earsing",
-"packageId": "com.earsing",
+"packageId": "com.bmf.earsing",
 "name": "이어싱(EarSing)",
 "logo": "https://moripae.github.io/icon/earsing_icon.png",
 "version": "0.0.2",
