@@ -1,0 +1,17 @@
+{
+  "latestVersion": "0.0.1",
+  "versionCode": 1,
+  "forceUpdate": false,
+  "downloadUrl": "https://drive.google.com/file/d/1Iw5HnEzNFEDqF4zhcFU2wMlY3j3AHjYE/view?usp=sharing",
+  "releases": [
+    {
+      "Version": "0.0.1",
+      "releaseDate": "2026-12-25",
+      "title": "신규 업데이",
+      "notes": [
+        "• 앱 이름 한글화",
+        "• 업데이트 버전 자동 다운로드 기능 추가"
+      ]
+    }
+  ]
+}
