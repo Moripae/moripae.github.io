@@ -89,8 +89,26 @@
 "countAsset": "earsing_count.txt",
 "countUrl": "https://github.com/Moripae/moripae.github.io/releases/download/count/earsing_count.txt",
 "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
-"registeredAt": "2026-12-17",
-"updatedAt": "2026-12-26"
+"registeredAt": "2026-12-25",
+"updatedAt": "2026-12-25"
+},
+{
+"id": "app_bstore",
+"packageId": "com.bmf.store",
+"name": "B스토어(B Store)",
+"logo": "https://moripae.github.io/icon/bstore_icon.png",
+"version": "0.0.1",
+"versionCode": 1,
+"description": "사람 기획 + AI 코딩으로 탄생한 소오비마의 앱들을 모아 놓은 B스토어.",
+"downloadUrl": "https://drive.google.com/file/d/1R4Y28wFIkPKv5-kqPhT5lZTKP4ElZ5mq/view?usp=sharing",
+"manualUrl": "",
+"releaseRepo": "",
+"releaseTag": "",
+"countAsset": "",
+"countUrl": "",
+"sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+"registeredAt": "2026-12-25",
+"updatedAt": "2026-12-28"
 },
 {
 "id": "app_stayon",
