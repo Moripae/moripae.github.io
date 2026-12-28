@@ -81,7 +81,7 @@
 "logo": "https://moripae.github.io/icon/earsing_icon.png",
 "version": "0.0.1",
 "versionCode": 1,
-"description": "이어폰으로 내 목소리를 실시간으로 들으며 연습하는 나만의 보컬 연습 앱! 구간 반복, 마이크 모니터링, 연습 기록 및 배지 시스템까지 한 번에 가능.\n이어싱(EarSing)은 유선 이어폰을 연결하고 유튜브의 원곡/반주 영상을 가져와서 내 목소리와 함께 실시간으로 들으며(인이어 모니터링) 연습할 수 있는 개인 맞춤형 보컬 연습 앱으로 매일의 연습 기록과 성취 배지를 모을 수 있습니다.",
+"description": "이어폰으로 내 목소리를 실시간으로 들으며 연습하는 나만의 보컬 연습 앱!\n구간 반복, 마이크 모니터링, 연습 기록 및 배지 시스템까지 한 번에 가능.\n이어싱(EarSing)은 유선 이어폰을 연결하고 유튜브의 원곡/반주 영상을 가져와서 내 목소리와 함께 실시간으로 들으며(인이어 모니터링) 연습할 수 있는 개인 맞춤형 보컬 연습 앱으로 매일의 연습 기록과 성취 배지를 모을 수 있습니다.",
 "downloadUrl": "https://drive.google.com/file/d/1BwxCbhPQhjt-obVHZNzFBnWr52Zj5OCp/view?usp=sharing",
 "manualUrl": "",
 "releaseRepo": "Moripae/moripae.github.io",
@@ -91,6 +91,24 @@
 "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
 "registeredAt": "2026-12-17",
 "updatedAt": "2026-12-26"
+},
+{
+"id": "app_stayon",
+"packageId": "com.bmf.stayon",
+"name": "화면끄지마(stayon)",
+"logo": "https://moripae.github.io/icon/stayon_icon.png",
+"version": "0.0.1",
+"versionCode": 1,
+"description": "항상 켜기·충전 중 유지 모드와 밝기·타이머를 지원하는 화면 유지 유틸리티 앱.\n화면끄지마 (StayOn)는 내비게이션, 영상 시청, 모니터링, 게임 테스트 등 화면이 꺼지면 안 되는 상황에서 화면을 꺼지지 않게 관리하는 유틸리티 앱입니다.\n시간 설정과 밝기 설정이 가능합니다.",
+"downloadUrl": "https://drive.google.com/file/d/1H2NdYgCdaelF6roxDaYoz5axUR1yWQnB/view?usp=sharing",
+"manualUrl": "",
+"releaseRepo": "Moripae/moripae.github.io",
+"releaseTag": "count",
+"countAsset": "stayon_count.txt",
+"countUrl": "https://github.com/Moripae/moripae.github.io/releases/download/count/stayon_count.txt",
+"sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+"registeredAt": "2026-12-27",
+"updatedAt": "2026-12-28"
 }
 ]
 }
