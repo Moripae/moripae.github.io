@@ -95,7 +95,7 @@
 {
 "id": "app_stayon",
 "packageId": "com.bmf.stayon",
-"name": "화면끄지마(stayon)",
+"name": "화면끄지마(StayOn)",
 "logo": "https://moripae.github.io/icon/stayon_icon.png",
 "version": "0.0.1",
 "versionCode": 1,
