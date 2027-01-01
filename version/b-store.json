@@ -127,6 +127,24 @@
 "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
 "registeredAt": "2026-12-27",
 "updatedAt": "2026-12-28"
+},
+{
+"id": "app_tadipl",
+"packageId": "com.bmf.tadipl",
+"name": "테디플(TADIPLl)",
+"logo": "https://moripae.github.io/icon/tadipl_icon.png",
+"version": "0.0.1",
+"versionCode": 1,
+"description": "로컬 음악 뮤직 플레이어.",
+"downloadUrl": "https://drive.google.com/file/d/1H2NdYgCdaelF6roxDaYoz5axUR1yWQnB/view?usp=sharing",
+"manualUrl": "",
+"releaseRepo": "Moripae/moripae.github.io",
+"releaseTag": "count",
+"countAsset": "tadipl_count.txt",
+"countUrl": "https://github.com/Moripae/moripae.github.io/releases/download/count/tadipl_count.txt",
+"sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+"registeredAt": "2026-12-28",
+"updatedAt": "2027-01-01"
 }
 ]
 }
